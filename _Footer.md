@@ -1,0 +1,1 @@
+If anything on this wiki feels to be out of date, feel free to submit an issue. :D
